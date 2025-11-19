@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f0f2f5;
+        }
+        .container {
+            width: 350px;
+            margin: 70px auto;
+            padding: 20px;
+            background: white;
+            box-shadow: 0 0 10px #ccc;
+            border-radius: 6px;
+        }
+        input, select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            background: #176d86;
+            color: white;
+            border: none;
+            margin-top: 15px;
+        }
+        a {
+            color: #176d86;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Login</h2>
+
+<form action="login" method="post">
+
+    <label>Login ID</label><br>
+    <input type="text" name="loginId" required><br><br>
+
+    <label>Password</label><br>
+    <input type="password" name="password" required><br><br>
+
+    <label>Select Role</label><br>
+    <select name="role" required>
+        <option value="student">Student</option>
+        <option value="librarian">Librarian</option>
+    </select><br><br>
+
+    <button type="submit">Login</button>
+</form>
+
+<p style="margin-top:12px;">
+  <a href="createAccount.html" style="color:#176d86;">Create student account</a>
+</p>
+
+
+</div>
+
+</body>
+</html>

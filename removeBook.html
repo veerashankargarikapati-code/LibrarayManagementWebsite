@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Remove Book</title>
+    <style>
+        body { font-family: Arial; background:#eef; padding:40px; }
+        .box { width:350px; padding:20px; background:white; border-radius:10px;
+               margin:auto; box-shadow:0 0 10px rgba(0,0,0,0.2); }
+        input, button { width:100%; padding:10px; margin:8px 0; }
+        button { background:red; color:white; border:none; cursor:pointer; }
+    </style>
+</head>
+<body>
+<div class="box">
+    <h2>Remove Book</h2>
+    <form action="librarian" method="post">
+        <input type="hidden" name="action" value="remove">
+        <input type="number" name="id" placeholder="Book ID" required>
+        <button type="submit">Remove Book</button>
+    </form>
+
+    <a href="librarian.html">Back</a>
+</div>
+</body>
+</html>

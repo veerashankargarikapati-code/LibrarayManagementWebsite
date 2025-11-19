@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Book</title>
+    <style>
+        body { font-family: Arial; background:#eef; padding:40px; }
+        .box { width:350px; padding:20px; background:white; border-radius:10px;
+               margin:auto; box-shadow:0 0 10px rgba(0,0,0,0.2); }
+        input, button { width:100%; padding:10px; margin:8px 0; }
+        button { background:green; color:white; border:none; cursor:pointer; }
+    </style>
+</head>
+<body>
+<div class="box">
+    <h2>Add Book</h2>
+    <form action="librarian" method="post">
+        <input type="hidden" name="action" value="add">
+        <input type="number" name="id" placeholder="Book ID" required>
+        <input type="text" name="name" placeholder="Book Name" required>
+        <input type="text" name="author" placeholder="Author" required>
+        <button type="submit">Add Book</button>
+    </form>
+
+    <a href="librarian.html">Back</a>
+</div>
+</body>
+</html>

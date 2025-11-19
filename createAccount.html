@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Create Student Account</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <style>
+    body{font-family:Arial;margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;
+      background:linear-gradient(120deg,#2193b0,#6dd5ed)}
+    .card{width:370px;background:#fff;padding:22px;border-radius:12px;box-shadow:0 6px 20px rgba(0,0,0,.15)}
+    h2{color:#0b6b8f;margin:0 0 14px}
+    input{width:100%;padding:12px;border:1px solid #ddd;border-radius:8px;margin:10px 0}
+    .btn{width:100%;padding:12px;background:#0b6b8f;color:#fff;border:none;border-radius:8px;cursor:pointer}
+    a{display:block;margin-top:12px;text-align:center;color:#176d86}
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>Create Student Account</h2>
+    <form action="createAccount" method="post">
+      <input type="text" name="loginId" placeholder="Choose Login ID" required />
+      <input type="password" name="password" placeholder="Choose Password" required />
+      <button class="btn" type="submit">Create Account</button>
+    </form>
+    <a href="index.html">Back to Login</a>
+  </div>
+</body>
+</html>
